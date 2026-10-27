@@ -1,10 +1,14 @@
 #+TITLE: What's New in Org GTD 3.0
 #+AUTHOR: Aldric Giacomoni
 #+DATE: 2023
+#+MACRO: backend-options (eval (cond ((org-export-derived-backend-p org-export-current-backend 'gfm) "#+OPTIONS: h:2 num:2 toc:0")(t "#+OPTIONS: h:2 num:t toc:t")))
+{{{backend-options}}}
+#+OPTIONS: t
+#+PROPERTY: header-args :eval never
 
-This document archives the changes introduced in Org GTD version 3.0.
+* What's New in 3.0
 
-* What's new in 3.0
+[This document archives the changes introduced in Org GTD version 3.0.]
 ** Minimum emacs version now 27.2
 It became too difficult for me to support 27.1.
 ** Organize menu has changed

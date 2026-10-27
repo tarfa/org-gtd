@@ -1,0 +1,43 @@
+#+TITLE: Org GTD Home
+:PREAMBLE:
+#+MACRO: year (eval (format-time-string "%Y"))
+#+OPTIONS: h:2 num:0 toc:0
+#+OPTIONS: broken-links:t
+:END:
+
+* Org GTD Documentation
+Welcome to the Org GTD documentation site.
+
+The documentation herein is generated using Emacs Orgmode using the [[https://github.com/Trevoke/org-gtd.el][Org GTD project files]][fn:1], with very minor modifications where necessary.
+
+This site uses the [[eww:https://zensical.org/][Zensical]] documentation framework, spiritual successor to [[https://www.mkdocs.org/][MkDocs]], which is now unmaintained. [[https://github.com/encode/mkdocs][MkDocs 2.0]] just came out in a pre-release version but Zensical is further along. See this [[https://squidfunk.github.io/mkdocs-material/blog/2026/02/18/mkdocs-2.0/][article]] about this from the team behind Material for MkDocs and Zensical. [[https://squidfunk.github.io/mkdocs-material/][Material for MkDocs]] started as a theme for MkDocs, then became a documentation framework of its own, built around MkDocs, reached end of life and now has become Zensical, built by the team that maintained Material for the past 10 years.
+
+The Copying information below applies to every page and document on this website.
+
+** Documents
+
+[[../org-gtd][Org GTD User Manual]] ([[../org-gtd/org-gtd.html][HTML]] | [[../org-gtd/org-gtd.pdf][PDF]])
+
+[[../org-gtd-diataxis][Org GTD Diataxis]] ([[../org-gtd-diataxis/org-gtd-diataxis.html][HTML]] | [[../org-gtd-diataxis/org-gtd-diataxis.pdf][PDF]])
+
+[[../sams-gtd-journey][Sam's GTD Journey]] ([[../sams-gtd-journey/sams-gtd-journey.html][HTML]] | [[../sams-gtd-journey/sams-gtd-journey.pdf][PDF]])
+
+** Copying
+:PROPERTIES:
+:copying:  t
+:END:
+
+Copyright (C) 2018-{{{year}}} Aldric Giacomoni <trevoke@gmail.com>
+
+You can redistribute this document and/or modify it under the terms
+of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any
+later version.
+
+This document is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+General Public License for more details.
+
+
+[fn:1]: This page and the About page are not part of the Org GTD project files.

@@ -1,8 +1,11 @@
 #+TITLE: Sam's GTD Journey
 #+AUTHOR: org-gtd
 #+DESCRIPTION: A narrative guide to adopting org-gtd, following one person's progressive journey from overwhelmed to organized.
+# #+OPTIONS: H:4 NUM:3 TOC:3
+#+MACRO: backend-options (eval (cond ((org-export-derived-backend-p org-export-current-backend 'gfm) "#+OPTIONS: h:4 num:3 toc:0")(t "#+OPTIONS: h:3 toc:t num:t")))
+{{{backend-options}}}
 
-* Introduction
+* Sam's GTD Journey
 
 This is a story about Sam, a software developer who felt constantly overwhelmed by too many things to remember. Follow along as Sam discovers org-gtd and progressively adopts its features over several weeks.
 
@@ -20,9 +23,9 @@ Read it like a story. Each "week" introduces new problems and solutions. Try the
 
 You should have org-gtd installed and configured. If not, see the [[info:org-gtd#Installing][Installation guide]] first.
 
-* Week 1: Getting Out of My Head
+** Week 1: Getting Out of My Head
 
-** Monday Morning
+*** Monday Morning
 
 Sam stares at their monitor, overwhelmed. In the last hour:
 
@@ -36,7 +39,7 @@ None of it is written down. All of it is swirling in Sam's head, creating anxiet
 
 Sam has heard about "Getting Things Done" and org-gtd. Today feels like the right day to try it.
 
-** The First Capture
+*** The First Capture
 
 Sam opens Emacs and tries the capture command:
 
@@ -67,7 +70,7 @@ Five captures, maybe two minutes. Everything that was bouncing around in Sam's h
 
 *Sam notices*: The capture buffer is simple. No decisions required. Just get it out of your head. This matches what Sam read about GTD—capture is about speed, not organization.
 
-** Processing the Inbox
+*** Processing the Inbox
 
 Sam has five things in the inbox. What now?
 
@@ -91,7 +94,7 @@ A transient menu appears with options:
 [k] Knowledge        [q] Quick action    [x] Trash
 #+end_example
 
-** Making the First Decision
+*** Making the First Decision
 
 "Call dentist" is one thing Sam needs to do, at some point, but not at a specific time. That sounds like a *single action*.
 
@@ -99,7 +102,7 @@ Sam presses *[s]*.
 
 The item disappears from the inbox. Sam doesn't see where it went, but trusts the system. One down, four to go.
 
-** More Decisions
+*** More Decisions
 
 The inbox shows the next item: "Review Alex's pull request"
 
@@ -125,7 +128,7 @@ Press *[s]*.
 
 *Sam notices*: Each decision took seconds. The transient menu made it obvious what the choices were. No agonizing required.
 
-** Seeing What's Actionable
+*** Seeing What's Actionable
 
 Sam's inbox is empty. Where did everything go?
 
@@ -149,7 +152,7 @@ Calendar items for today:
 
 Sam feels calmer already. They know what the options are.
 
-** Getting Things Done
+*** Getting Things Done
 
 Sam picks up the phone and calls the dentist. Appointment scheduled for next month.
 
@@ -161,7 +164,7 @@ The item disappears from the list.
 
 *Sam checks*: Three items remain in the engage view. Clean. Simple. No completed items cluttering the view.
 
-** End of Day Reflection
+*** End of Day Reflection
 
 Sam completed three tasks today:
 - Called the dentist
@@ -180,7 +183,7 @@ Two items remain for tomorrow:
 4. *Engage* shows what's actionable (~C-c d e~)—not everything, just next actions
 5. *Done* removes it from the list—no manual cleanup needed
 
-** Tuesday: Building the Habit
+*** Tuesday: Building the Habit
 
 Sam's morning starts with three new captures:
 
@@ -205,7 +208,7 @@ Check engage view: Five items now, including the license renewal from yesterday.
 
 This takes maybe 5 minutes a day. But Sam's head is clear.
 
-** Friday: Archiving
+*** Friday: Archiving
 
 It's Friday. Sam has completed seven items this week. The engage view shows just two remaining next actions.
 
@@ -221,7 +224,7 @@ The archived items move to an archive file, keeping the active files clean.
 
 *Sam learns*: Archiving is for weekly review, not daily. Let completed items accumulate for a few days, then archive them all at once. Some people look at their archives to see what they accomplished.
 
-** Week 1 Summary
+*** Week 1 Summary
 
 Sam went from "everything in my head" to "everything in the system" in one week.
 
@@ -242,9 +245,9 @@ The workflow:
 
 That comes next.
 
-* Week 2: Discovering Projects
+** Week 2: Discovering Projects
 
-** The Multi-Step Problem
+*** The Multi-Step Problem
 
 Sam gets an assignment: "Implement the new authentication feature."
 
@@ -265,17 +268,17 @@ But that's not actionable. What's the /next/ action? Reading the spec.
 
 Should Sam capture five separate items? That seems wrong—they're all part of one thing.
 
-** Capturing as a Project
+*** Capturing as a Project
 
 Sam tries something different. In the capture buffer:
 
 #+begin_example
-* Implement authentication feature
-** Read the auth spec document
-** Implement token validation
-** Write unit tests for auth
-** Update API documentation
-** Get security team code review
+** Implement authentication feature
+*** Read the auth spec document
+*** Implement token validation
+*** Write unit tests for auth
+*** Update API documentation
+*** Get security team code review
 #+end_example
 
 Notice the structure:
@@ -284,7 +287,7 @@ Notice the structure:
 
 Sam saves with ~C-c C-c~.
 
-** Organizing as a Project
+*** Organizing as a Project
 
 Sam processes the inbox (~C-c d p~).
 
@@ -301,7 +304,7 @@ This time, Sam chooses *[p]* for Project.
 
 Sam didn't have to manage any of that.
 
-** Seeing the Project in Action
+*** Seeing the Project in Action
 
 Check the engage view:
 
@@ -320,7 +323,7 @@ Only "Read the auth spec" appears. Not the other four tasks. They're blocked—w
 
 *Sam realizes*: The engage view shows actionable work. Since Sam can't implement token validation until they've read the spec, it doesn't show up. The system knows the sequence.
 
-** Completing Project Tasks
+*** Completing Project Tasks
 
 Sam reads the spec. It takes about an hour.
 
@@ -339,15 +342,15 @@ Headlines with NEXT keyword:
 
 *Sam's revelation*: They don't have to think about which task is next. They don't have to manually change status. Complete one task, and the next becomes available. The system handles the workflow.
 
-** Parallel Work
+*** Parallel Work
 
 A few days later, Sam has a new project: "Set up home office"
 
 #+begin_example
-* Set up home office
-** Order standing desk
-** Order monitor arm
-** Order cable management kit
+** Set up home office
+*** Order standing desk
+*** Order monitor arm
+*** Order cable management kit
 #+end_example
 
 Wait—these don't need to be sequential. Sam can order all three things at once.
@@ -358,7 +361,7 @@ After organizing, Sam checks the engage view... and sees only "Order standing de
 
 That's not right. These should all be NEXT since they're independent.
 
-** Custom Dependencies
+*** Custom Dependencies
 
 Sam opens the project file and looks at the tasks. Each task has properties like ~ORG_GTD_BLOCKS~ and ~ORG_GTD_DEPENDS_ON~ that control the sequence.
 
@@ -375,7 +378,7 @@ For simple parallel work, option 1 is easiest. But for complex projects with som
 
 For now, Sam reorganizes the home office items as three single actions. Simple enough.
 
-** A Real Complex Project
+*** A Real Complex Project
 
 The authentication feature becomes more interesting. After implementing token validation, Sam learns that documentation and code review can happen in parallel—but both need the implementation done first.
 
@@ -391,7 +394,7 @@ Sam could model this with custom dependencies. For now, Sam keeps it simple: let
 
 *Sam's principle*: Start simple. Sequential projects cover 90% of cases. Learn the advanced features when you genuinely need them.
 
-** Week 2 Summary
+*** Week 2 Summary
 
 Sam now handles both simple tasks and multi-step projects.
 
@@ -409,9 +412,9 @@ Key behaviors:
 - Filtering by context (work vs home vs errands)
 - Reflecting on areas of focus
 
-* Week 3: Working with Context
+** Week 3: Working with Context
 
-** The Context Problem
+*** The Context Problem
 
 Sam's system is working great. Twenty items in their list, a mix of work and personal. But something's off.
 
@@ -435,7 +438,7 @@ Half of these don't make sense at 9 PM:
 
 Sam wants to see only what's relevant /right now/.
 
-** Introducing Tags
+*** Introducing Tags
 
 GTD has a concept of "context"—the conditions under which you can do something. Common contexts:
 
@@ -447,7 +450,7 @@ GTD has a concept of "context"—the conditions under which you can do something
 
 Sam decides to start tagging items with context.
 
-** Adding Tags While Organizing
+*** Adding Tags While Organizing
 
 Sam captures a new item:
 
@@ -463,14 +466,14 @@ When processing and organizing as a single action, org-gtd prompts for tags. Sam
 
 Now this item is tagged. Sam can see it in the engage view with the tag.
 
-** Retroactively Tagging
+*** Retroactively Tagging
 
 What about existing items? Sam needs to tag those too.
 
 Sam opens the file where items are stored (~C-c d e~ then navigate to an item and press ~RET~ to open it). On the headline, Sam adds a tag:
 
 #+begin_example
-*** NEXT Call dentist to reschedule :@phone:
+**** NEXT Call dentist to reschedule                                 :@phone:
 #+end_example
 
 Or use org-mode's tag command: ~C-c C-c~ on a headline, then type the tag.
@@ -483,7 +486,7 @@ Sam goes through existing items and adds context tags:
 - Computer anywhere: ~@computer~
 - Home only: ~@home~
 
-** Creating a Context View
+*** Creating a Context View
 
 Now Sam wants to filter. At 9 PM at home, show only ~@home~ or ~@computer~ items.
 
@@ -501,7 +504,7 @@ Sam creates a custom view:
 
 Now ~M-x my-evening-tasks~ shows only relevant items.
 
-** Context View Examples
+*** Context View Examples
 
 Sam creates a few more:
 
@@ -541,7 +544,7 @@ Sam creates a few more:
      (tags . ("@quick")))))
 #+end_src
 
-** Using Context in Daily Workflow
+*** Using Context in Daily Workflow
 
 Sam's new routine:
 
@@ -558,7 +561,7 @@ Sam's new routine:
 1. ~M-x my-evening-tasks~ to see home/computer tasks
 2. Ignore work stuff until tomorrow
 
-** The Mental Shift
+*** The Mental Shift
 
 Before tags, Sam looked at their list and mentally filtered: "I can't do that one... or that one... that's work... oh, here's one I can do."
 
@@ -566,7 +569,7 @@ Now the view does the filtering. Sam sees only what's possible right now.
 
 *Sam's insight*: The engage view answers "what CAN I do?" Context views answer "what SHOULD I do right now?" Both are valuable.
 
-** Week 3 Summary
+*** Week 3 Summary
 
 Tags add context to tasks. Combined with custom views, Sam can filter their system to match their current situation.
 
@@ -582,9 +585,9 @@ Tags add context to tasks. Combined with custom views, Sam can filter their syst
 *What Sam hasn't learned yet*:
 - Reflecting on life areas to maintain balance
 
-* Week 4: Areas of Focus
+** Week 4: Areas of Focus
 
-** The Imbalance
+*** The Imbalance
 
 It's Friday. Sam looks back at the week:
 - 15 work tasks completed
@@ -596,7 +599,7 @@ Sam has been productive at work. But other parts of life are being neglected. Ex
 
 The GTD system captured everything—including things Sam wanted to do for health and relationships. But those items kept getting pushed aside in favor of work tasks.
 
-** The Horizons of Focus
+*** The Horizons of Focus
 
 GTD talks about "horizons of focus"—different altitudes from which you view your life:
 
@@ -609,7 +612,7 @@ GTD talks about "horizons of focus"—different altitudes from which you view yo
 
 Sam has been living at runway level. Time to zoom out.
 
-** Defining Areas of Focus
+*** Defining Areas of Focus
 
 Areas of focus are the ongoing responsibilities and roles in your life. Sam brainstorms:
 
@@ -630,7 +633,7 @@ Areas of focus are the ongoing responsibilities and roles in your life. Sam brai
 
 These aren't tasks—they're buckets that tasks fall into. Every task should connect to an area of focus.
 
-** Configuring Areas in org-gtd
+*** Configuring Areas in org-gtd
 
 Sam adds areas of focus to their configuration:
 
@@ -641,7 +644,7 @@ Sam adds areas of focus to their configuration:
 
 Now when organizing items, org-gtd can prompt for area of focus (if configured to do so).
 
-** Tagging Existing Items
+*** Tagging Existing Items
 
 Sam goes through existing items and adds area tags:
 - Work tasks: no extra tag (they're obviously work)
@@ -649,7 +652,7 @@ Sam goes through existing items and adds area tags:
 - "Research vacation" → ~:Family:~
 - "Review investment account" → ~:Finances:~
 
-** The Weekly Reflect
+*** The Weekly Reflect
 
 On Sunday, Sam sits down for a weekly review. Part of this is checking each area of focus:
 
@@ -671,7 +674,7 @@ Creative: 0 active tasks
 
 *Sam sees the problem*: Health and Finances have zero active tasks. These areas are being neglected.
 
-** Creating Balance
+*** Creating Balance
 
 Sam captures tasks for neglected areas:
 
@@ -696,7 +699,7 @@ Creative: 0 active tasks
 
 Creative is still empty, but Sam decides that's okay for now—they're focused on other things this month.
 
-** The Higher Perspective
+*** The Higher Perspective
 
 Areas of focus aren't just for balance. They answer important questions:
 
@@ -712,7 +715,7 @@ Before saying yes, check: which area does this serve? Is that area already overl
 
 If an area has too many tasks, some might not be essential. Review with area in mind.
 
-** Creating Area Views
+*** Creating Area Views
 
 Sam creates views for periodic reflection:
 
@@ -739,7 +742,7 @@ Sam creates views for periodic reflection:
      (area-of-focus . "Work"))))
 #+end_src
 
-** Sam's Weekly Reflect Routine
+*** Sam's Weekly Reflect Routine
 
 Every Sunday, Sam:
 
@@ -751,7 +754,7 @@ Every Sunday, Sam:
 
 This takes about 30 minutes and provides clarity for the week ahead.
 
-** Week 4 Summary
+*** Week 4 Summary
 
 Areas of focus connect daily tasks to life's bigger picture.
 
@@ -763,18 +766,18 @@ Areas of focus connect daily tasks to life's bigger picture.
 
 *Key insight*: You can be very productive at the wrong things. Areas of focus help ensure you're working on what matters.
 
-* Where Sam Is Now
+** Where Sam Is Now
 
 Four weeks later, Sam has a complete GTD system:
 
-** Daily Workflow
+*** Daily Workflow
 
 1. *Capture* - Things come up, they go in the inbox (~C-c d c~)
 2. *Process* - Clear inbox to zero, decide on each item (~C-c d p~)
 3. *Engage* - See what's actionable, filtered by context (~C-c d e~ or custom views)
 4. *Do* - Complete tasks, mark them DONE
 
-** Weekly Workflow
+*** Weekly Workflow
 
 1. *Reflect on areas* - Check that all life areas have attention
 2. *Review projects* - Ensure active projects have next actions
@@ -782,7 +785,7 @@ Four weeks later, Sam has a complete GTD system:
 4. *Archive completed* - Clean up done items
 5. *Plan ahead* - What must happen this week?
 
-** The System Sam Uses
+*** The System Sam Uses
 
 | Feature | How Sam uses it |
 |---------|-----------------|
@@ -794,7 +797,7 @@ Four weeks later, Sam has a complete GTD system:
 | Someday/Maybe | Ideas and possibilities for later |
 | Archive | Keep active lists clean |
 
-** What Changed
+*** What Changed
 
 *Before org-gtd*:
 - Everything in Sam's head
@@ -808,7 +811,7 @@ Four weeks later, Sam has a complete GTD system:
 - Works on what's actionable and contextually appropriate
 - Weekly reflect ensures nothing falls through the cracks
 
-** Sam's Advice
+*** Sam's Advice
 
 If Sam were to give advice to a new org-gtd user:
 
@@ -822,7 +825,7 @@ The system is only as good as you trust it. And you only trust it if you use it 
 
 Welcome to stress-free productivity.
 
-* Quick Reference
+** Quick Reference
 
 The commands Sam uses most:
 

@@ -150,9 +150,11 @@ org-mode are deliberate:
 The further org-gtd stays from reinventing org-mode, the better it
 composes with the rest of your Emacs.
 
-** Further reading
+#+begin_export texinfo
+**, Further reading
 
 - Tutorial --- try it: [[#quick-start][Quick start: from blank inbox to your first NEXT action]]
 - How-to --- apply it: [[#capture-and-process][How to capture and process the inbox]]
 - Reference --- look it up: [[#type-registry][Type registry]]
 - Sibling explanation: [[#about-the-type-system][About the type system]]
+#+end_export

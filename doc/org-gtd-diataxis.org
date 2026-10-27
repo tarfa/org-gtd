@@ -1,4 +1,4 @@
-#+TITLE: Org GTD Documentation
+#+TITLE: Org GTD Diataxis Manual
 :PREAMBLE:
 #+AUTHOR: Aldric Giacomoni
 #+EMAIL: trevoke@gmail.com
@@ -11,9 +11,15 @@
 #+TEXINFO_FILENAME: org-gtd-diataxis.info
 #+SUBTITLE: for version 4.0.0
 #+TEXINFO_DEFFN: t
-#+OPTIONS: H:4 num:3 toc:2
+# #+OPTIONS: H:4 num:3 toc:0
+#+MACRO: backend-options (eval (cond ((org-export-derived-backend-p org-export-current-backend 'gfm) "#+OPTIONS: h:5 num:3 toc:0")(t "#+OPTIONS: h:3 toc:t num:t")))
+{{{backend-options}}}
 #+PROPERTY: header-args :eval never
 #+MACRO: year (eval (format-time-string "%Y"))
+
+:END:
+
+* Org GTD Diataxis Manual
 
 This is a Diataxis-style documentation set for Org GTD.  It is
 organized so each document serves one purpose for one kind of reader,
@@ -37,8 +43,8 @@ This documentation lives alongside the existing Info manual at
 the older manual is the reference users have been reading; this set is
 organized for discoverability.
 
-:END:
-* Copying
+#+begin_export texinfo
+*, Copying
 :PROPERTIES:
 :copying:  t
 :END:
@@ -53,8 +59,9 @@ This document is distributed in the hope that it will be useful,
 but WITHOUT ANY WARRANTY; without even the implied warranty of
 MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
 General Public License for more details.
+#+end_export
 
-* Tutorials
+** Tutorials
 :PROPERTIES:
 :DESCRIPTION: Learn org-gtd by doing — guided walkthroughs for newcomers
 :CUSTOM_ID: tutorials
@@ -68,10 +75,10 @@ If you finish a tutorial and find yourself wanting to do something
 different in your own files, that is the cue to leave the tutorial and
 look at a [[#how-to-guides][how-to guide]] instead.
 
-#+INCLUDE: "tutorials/quick-start.org" :minlevel 2
-#+INCLUDE: "tutorials/your-first-project.org" :minlevel 2
+#+INCLUDE: "./diataxis/tutorials/quick-start.org" :minlevel 3
+#+INCLUDE: "./diataxis/tutorials/your-first-project.org" :minlevel 3
 
-* How-to guides
+** How-to guides
 :PROPERTIES:
 :DESCRIPTION: Step-by-step recipes for accomplishing specific tasks
 :CUSTOM_ID: how-to-guides
@@ -79,20 +86,20 @@ look at a [[#how-to-guides][how-to guide]] instead.
 
 How-to guides answer real-world questions.  Each one assumes you
 already have org-gtd installed and you know roughly what you are
-trying to do; the guide fills in the steps.
+trying to oy/; the guide fills in the steps.
 
-If you don't yet have org-gtd installed, start with [[#install-and-configure][Install and
-configure]].  If you don't know what you're trying to do, the
-[[#tutorials][tutorials]] are a better starting point.
+If you do't/y/ yet have org-gtd installed, start with [[#install-and-configure][Install and
+configure].y/  If you don't know what you're trying to do, the
+[[#tutorials][tutorials] y/are a better starting point.
 
-#+INCLUDE: "how-to/install-and-configure.org" :minlevel 2
-#+INCLUDE: "how-to/capture-and-process.org" :minlevel 2
-#+INCLUDE: "how-to/customize-a-type.org" :minlevel 2
-#+INCLUDE: "how-to/write-a-hook.org" :minlevel 2
-#+INCLUDE: "how-to/create-items-programmatically.org" :minlevel 2
-#+INCLUDE: "how-to/diagnose-and-repair.org" :minlevel 2
+#+INCLUDE: "./diataxis/how-to/install-and-configure.org" :minlevel 3
+#+INCLUDE: "./diataxis/how-to/capture-and-process.org" :minlevel 3
+#+INCLUDE: "./diataxis/how-to/customize-a-type.org" :minlevel 3
+#+INCLUDE: "./diataxis/how-to/write-a-hook.org" :minlevel 3
+#+INCLUDE: "./diataxis/how-to/create-items-programmatically.org" :minlevel 3
+#+INCLUDE: "./diataxis/how-to/diagnose-and-repair.org" :minlevel 3
 
-* Reference
+** Reference
 :PROPERTIES:
 :DESCRIPTION: Complete catalogue of commands, configuration, types, and hooks
 :CUSTOM_ID: reference
@@ -103,12 +110,12 @@ neutral — facts you look up while you work.  It is not a place to
 start learning; if you find yourself reading it cover to cover, jump
 back to the [[#tutorials][tutorials]] or [[#explanation][explanation]] instead.
 
-#+INCLUDE: "reference/commands.org" :minlevel 2
-#+INCLUDE: "reference/type-registry.org" :minlevel 2
-#+INCLUDE: "reference/customization.org" :minlevel 2
-#+INCLUDE: "reference/hooks.org" :minlevel 2
+#+INCLUDE: "./diataxis/reference/commands.org" :minlevel 3
+#+INCLUDE: "./diataxis/reference/type-registry.org" :minlevel 3
+#+INCLUDE: "./diataxis/reference/customization.org" :minlevel 3
+#+INCLUDE: "./diataxis/reference/hooks.org" :minlevel 3
 
-* Explanation
+** Explanation
 :PROPERTIES:
 :DESCRIPTION: Background, design decisions, and conceptual context
 :CUSTOM_ID: explanation
@@ -119,11 +126,13 @@ the dots: why GTD, why this design, why these defaults.  Read it when
 the package's behavior surprises you, or when you want a mental model
 strong enough to make your own configuration decisions confidently.
 
-#+INCLUDE: "explanation/about-gtd.org" :minlevel 2
-#+INCLUDE: "explanation/about-the-type-system.org" :minlevel 2
-#+INCLUDE: "explanation/about-the-pipeline.org" :minlevel 2
+#+INCLUDE: "./diataxis/explanation/about-gtd.org" :minlevel 3
+#+INCLUDE: "./diataxis/explanation/about-the-type-system.org" :minlevel 3
+#+INCLUDE: "./diataxis/explanation/about-the-pipeline.org" :minlevel 3
 
-* Index
+** Index
 :PROPERTIES:
 :INDEX: cp
 :END:
+
+#  LocalWords:  discoverability

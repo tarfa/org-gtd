@@ -140,9 +140,11 @@ function-pointer slots on the type entry, *observe* via hooks. Keep
 those two distinct and the rest of the package's extensibility falls
 out of the design naturally.
 
-** Further reading
+#+begin_export texinfo
+**, Further reading
 
 - Tutorial --- try it: [[#your-first-project][Your first project]]
 - How-to --- apply it: [[#write-a-hook][How to write a hook]]
 - Reference --- look it up: [[#hooks][Hooks reference]]
 - Sibling explanations: [[#about-gtd][About GTD]], [[#about-the-type-system][About the type system]]
+#+end_export

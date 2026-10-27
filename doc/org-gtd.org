@@ -11,9 +11,18 @@
 #+TEXINFO_FILENAME: ../org-gtd.info
 #+SUBTITLE: for version 4.0.0
 #+TEXINFO_DEFFN: t
-#+OPTIONS: H:3 num:3 toc:2
+# #+OPTIONS: H:6 num:3 toc:2
+#+MACRO: backend-options (eval (cond ((org-export-derived-backend-p org-export-current-backend 'gfm) "#+OPTIONS: h:7 num:3 toc:0")(t "#+OPTIONS: h:3 toc:t num:t")))
+{{{backend-options}}}
 #+PROPERTY: header-args :eval never
 #+MACRO: year (eval (format-time-string "%Y"))
+#+LATEX_HEADER: \usepackage{enumitem}
+#+LATEX_HEADER: \setlistdepth{8}
+#+LATEX_HEADER: \renewlist{itemize}{itemize}{8}
+
+:END:
+
+* Org GTD User Manual
 
 Org GTD is an attempt to implement the GTD flow described in the GTD
 book as faithfully as possible.
@@ -21,8 +30,8 @@ book as faithfully as possible.
 #+TEXINFO: @noindent
 This manual is for Org GTD version 4.0.0
 
-:END:
-* Copying
+#+begin_export texinfo
+*, Copying
 :PROPERTIES:
 :copying:  t
 :END:
@@ -37,8 +46,9 @@ This document is distributed in the hope that it will be useful,
 but WITHOUT ANY WARRANTY; without even the implied warranty of
 MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
 General Public License for more details.
+#+end_export
 
-* Summary
+** Summary
 :PROPERTIES:
 :DESCRIPTION: quick intro to GTD
 :END:
@@ -94,16 +104,16 @@ This package provides a system that allows you to capture incoming things into a
                 Waiting For        Next Actions                      Calendar
 #+end_example
 
-#+INCLUDE: "whats-new-4.0.org"
+#+INCLUDE: "./classic/whats-new-4.0.org" :minlevel 2
 
-#+INCLUDE: "setting-up-org-gtd.org"
+#+INCLUDE: "./classic/setting-up-org-gtd.org" :minlevel 2
 
-#+INCLUDE: "getting-started-with-org-gtd-manual-section.org"
+#+INCLUDE: "./classic/getting-started-with-org-gtd-manual-section.org" :minlevel 2
 
-#+INCLUDE: "using-org-gtd.org"
+#+INCLUDE: "./classic/using-org-gtd.org" :minlevel 2
 
-#+INCLUDE: "reference.org"
+#+INCLUDE: "./classic/reference.org" :minlevel 2
 
-#+INCLUDE: "extending-org-gtd.org"
+#+INCLUDE: "./classic/extending-org-gtd.org" :minlevel 2
 
-#+INCLUDE: "troubleshooting.org"
+#+INCLUDE: "./classic/troubleshooting.org" :minlevel 2

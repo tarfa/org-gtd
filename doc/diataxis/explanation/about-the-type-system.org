@@ -151,9 +151,11 @@ separate is the design's central constraint. See
 [[#about-the-pipeline][About the pipeline]] for that side of the
 story.
 
-** Further reading
+#+begin_export texinfo
+**, Further reading
 
 - Tutorial --- try it: [[#your-first-project][Your first project]]
 - How-to --- apply it: [[#customize-a-type][How to customize a type]]
 - Reference --- look it up: [[#type-registry][Type registry]]
 - Sibling explanations: [[#about-gtd][About GTD]], [[#about-the-pipeline][About the pipeline]]
+#+end_export

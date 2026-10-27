@@ -1,0 +1,56 @@
+#+TITLE: Org GTD Dev Plans
+:PREAMBLE:
+#+AUTHOR: Aldric Giacomoni
+#+EMAIL: trevoke@gmail.com
+#+DATE: 2015-{{{year}}}
+#+LANGUAGE: en
+
+#+SUBTITLE: for version 4.0.0
+#+OPTIONS: H:6 num:3 toc:2
+#+PROPERTY: header-args :eval never
+#+MACRO: year (eval (format-time-string "%Y"))
+
+:END:
+
+[[file:plans/test-suite-streamlining.md::#test-suite-streamlining-plan][Test Suite Plan]]
+
+[[file:plans/2025-01-26-skip-refile-design.md][2025-01-25 - Skip refile design]]
+
+[[file:plans/2025-01-26-skip-refile-implementation.md][2025-01-26 - Skip Refile Implementation Plan]]
+
+[[file:plans/2025-01-28-organize-help-buffer-design.md][2025-01-24 - Organize Help Buffer Design]]
+
+[[file:plans/2025-01-unified-organize-flow.md][2025-01 - Implementation Plan: Unified Organize Flow]]
+
+[[file:plans/2025-05-29-e-unit-migration-design.md][2025-05-29 - E-Unit Test Migration Design]]
+
+[[file:plans/2025-11-27-consolidate-type-system.md][2025-11-27 - Consolidate GTD Type System Implementation Plan]]
+
+[[file:plans/2025-11-27-user-types-and-docs.md][2025-11-27 - User Type Customization and Documentation Update]]
+
+[[file:plans/2025-11-27-view-dsl-simplification-implementation.md][2025-11-27 - View DSL Simplification Implementation Plan]]
+
+[[file:plans/2025-11-27-view-dsl-simplification.md][2025-11-27 - View DSL Simplification Design]]
+
+[[file:plans/2025-11-29-unified-reactivation-design.md][2025-11-29 - Unified Reactivation System Design]]
+
+[[file:plans/2025-11-29-unified-reactivation-implementation.md][2025-11-29 - Unified Reactivation System Implementation Plan]]
+
+[[file:plans/2025-12-01-buttercup-to-eunit-migration.md][2025-12-01 - Buttercup to E-Unit Migration Plan]]
+
+[[file:plans/2025-12-02-melpazoid-fixes.md][2025-12-02 - Melpazoid Fixes Implementation Plan]]
+
+[[file:plans/2025-12-04-view-dsl-refinements-design.md][2025-12-04 - View DSL Refinements Design]]
+
+[[file:plans/2025-12-11-priority-effort-clocked-filters-design.md][2025-12-11 - Priority, Effort, and Clocked Filters for View DSL]]
+
+[[file:plans/2025-12-11-priority-effort-clocked-implementation.md][2025-12-11 - Priority, Effort, and Clocked Filters Implementation Plan]]
+
+[[file:plans/2025-12-13-someday-review-design.md][2025-12-13 - Someday/Maybe Review Feature]]
+
+[[file:plans/2025-12-13-someday-review-implementation.md][2025-12-13 - Someday/Maybe Review Implementation Plan]]
+
+[[file:plans/2025-12-21-graph-fix-todo-keywords.md][2025-12-21 - Plan: Fix TODO Keywords After Graph Operations]]
+
+[[file:plans/test-suite-streamlining.md][Test Suite Streamlining Plan]]
+
