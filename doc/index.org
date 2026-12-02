@@ -16,9 +16,9 @@ The Copying information below applies to every page and document on this website
 
 ** Documents
 
-[[../org-gtd][Org GTD User Manual]] ([[../org-gtd/org-gtd.html][HTML]] | [[../org-gtd/org-gtd.pdf][PDF]])
+[[../user-manual][User Manual]] ([[../user-manual/user-manual.html][HTML]] | [[../user-manual/user-manual.pdf][PDF]])
 
-[[../org-gtd-diataxis][Org GTD Diataxis]] ([[../org-gtd-diataxis/org-gtd-diataxis.html][HTML]] | [[../org-gtd-diataxis/org-gtd-diataxis.pdf][PDF]])
+[[../diataxis-manual][Diataxis Manual]] ([[../diataxis-manual/diataxis-manual.html][HTML]] | [[../diataxis-manual/diataxis-manual.pdf][PDF]])
 
 [[../sams-gtd-journey][Sam's GTD Journey]] ([[../sams-gtd-journey/sams-gtd-journey.html][HTML]] | [[../sams-gtd-journey/sams-gtd-journey.pdf][PDF]])
 

@@ -80,7 +80,7 @@ You can now control refile prompting behavior for each GTD item type independent
 
 - *Fine-grained control* - Configure which item types prompt for refile target selection vs. auto-refile to first target
 - *Sensible defaults* - Most item types prompt by default; quick actions, knowledge, and trash auto-refile
-- *Deprecates ~org-gtd-refile-to-any-target~* - The old boolean is replaced by ~org-gtd-refile-prompt-for-types~, a list of types that should prompt
+- *Deprecates* ~org-gtd-refile-to-any-target~ - The old boolean is replaced by ~org-gtd-refile-prompt-for-types~, a list of types that should prompt
 
 See [[#refiling-after-organizing][Refiling to the appropriate area]] for configuration details.
 
@@ -98,7 +98,7 @@ If you're upgrading from 3.x, see the [[#upgrading][Upgrading section]] for comp
 
 1. Update your keyword configuration to use ~org-gtd-keyword-mapping~
 2. Remove any ~#+TODO:~ lines from your GTD files
-3. *Run the migration: ~M-x org-gtd-upgrade-v3-to-v4~* (required for projects to work!)
+3. *Run the migration:* ~M-x org-gtd-upgrade-v3-to-v4~ (required for projects to work!)
 
 For new installations, just configure ~org-todo-keywords~ and ~org-gtd-keyword-mapping~ and you're ready to go.
 

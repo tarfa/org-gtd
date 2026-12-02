@@ -1,9 +1,14 @@
 #+TITLE: Sam's GTD Journey
 #+AUTHOR: org-gtd
 #+DESCRIPTION: A narrative guide to adopting org-gtd, following one person's progressive journey from overwhelmed to organized.
+#+PROPERTY: header-args :eval never
 # #+OPTIONS: H:4 NUM:3 TOC:3
 #+MACRO: backend-options (eval (cond ((org-export-derived-backend-p org-export-current-backend 'gfm) "#+OPTIONS: h:4 num:3 toc:0")(t "#+OPTIONS: h:3 toc:t num:t")))
 {{{backend-options}}}
+
+#+LATEX_COMPILER: lualatex
+#+LATEX_HEADER: \usepackage{fontspec}
+#+LATEX_HEADER: \usepackage{fullpage}
 
 * Sam's GTD Journey
 
@@ -272,14 +277,14 @@ Should Sam capture five separate items? That seems wrong—they're all part of o
 
 Sam tries something different. In the capture buffer:
 
-#+begin_example
-** Implement authentication feature
-*** Read the auth spec document
-*** Implement token validation
-*** Write unit tests for auth
-*** Update API documentation
-*** Get security team code review
-#+end_example
+#+begin_src org
+  ,** Implement authentication feature
+  ,*** Read the auth spec document
+  ,*** Implement token validation
+  ,*** Write unit tests for auth
+  ,*** Update API documentation
+  ,*** Get security team code review
+#+end_src
 
 Notice the structure:
 - ~*~ is the project headline
@@ -347,10 +352,10 @@ Headlines with NEXT keyword:
 A few days later, Sam has a new project: "Set up home office"
 
 #+begin_example
-** Set up home office
-*** Order standing desk
-*** Order monitor arm
-*** Order cable management kit
+,** Set up home office
+,*** Order standing desk
+,*** Order monitor arm
+,*** Order cable management kit
 #+end_example
 
 Wait—these don't need to be sequential. Sam can order all three things at once.
@@ -473,7 +478,7 @@ What about existing items? Sam needs to tag those too.
 Sam opens the file where items are stored (~C-c d e~ then navigate to an item and press ~RET~ to open it). On the headline, Sam adds a tag:
 
 #+begin_example
-**** NEXT Call dentist to reschedule                                 :@phone:
+,**** NEXT Call dentist to reschedule                                 :@phone:
 #+end_example
 
 Or use org-mode's tag command: ~C-c C-c~ on a headline, then type the tag.

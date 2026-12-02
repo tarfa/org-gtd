@@ -17,6 +17,11 @@
 #+PROPERTY: header-args :eval never
 #+MACRO: year (eval (format-time-string "%Y"))
 
+#+LATEX_COMPILER: lualatex
+#+LATEX_HEADER: \usepackage{fontspec}
+#+LATEX_HEADER: \usepackage{fullpage}
+
+#+EXPORT_FILE_NAME: diataxis-manual
 :END:
 
 * Org GTD Diataxis Manual
@@ -44,7 +49,7 @@ the older manual is the reference users have been reading; this set is
 organized for discoverability.
 
 #+begin_export texinfo
-*, Copying
+\* Copying
 :PROPERTIES:
 :copying:  t
 :END:

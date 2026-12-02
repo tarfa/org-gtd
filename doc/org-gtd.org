@@ -16,9 +16,20 @@
 {{{backend-options}}}
 #+PROPERTY: header-args :eval never
 #+MACRO: year (eval (format-time-string "%Y"))
+
+#+LATEX_COMPILER: lualatex
+#+LATEX_HEADER: \usepackage{fontspec}
+#+LATEX_HEADER: \setmainfont{Latin Modern Roman}
+#+LATEX_HEADER: \setsansfont{Latin Modern Sans}
+#+LATEX_HEADER: \setmonofont{Latin Modern Typewriter}
+#+LATEX_HEADER: \usepackage{fullpage}
 #+LATEX_HEADER: \usepackage{enumitem}
-#+LATEX_HEADER: \setlistdepth{8}
-#+LATEX_HEADER: \renewlist{itemize}{itemize}{8}
+#+LATEX_HEADER: \renewlist{itemize}{itemize}{2}
+#+LATEX_HEADER: \setlist[itemize]{label=\textbullet}
+#+LATEX_HEADER: \renewlist{enumerate}{enumerate}{5}
+#+LATEX_HEADER: \setlist[enumerate]{label=\textbullet}
+
+#+EXPORT_FILE_NAME: user-manual
 
 :END:
 
@@ -31,7 +42,7 @@ book as faithfully as possible.
 This manual is for Org GTD version 4.0.0
 
 #+begin_export texinfo
-*, Copying
+,* Copying
 :PROPERTIES:
 :copying:  t
 :END:
